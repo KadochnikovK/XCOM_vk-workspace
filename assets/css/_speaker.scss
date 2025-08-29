@@ -25,35 +25,99 @@
         flex: 1;
         height: 1px;
         background-color: white;
-        min-width: 20px;
+        min-width: 40px;
         position: relative;
+
         &::before,
         &::after {
             content: "";
             position: absolute;
             background-color: white;
             height: 1px;
-            width: 40px;
+            width: 20px;
             top: 50%;
             right: -5px;
         }
 
         &::before {
-            top: -14px;
+            top: -6px;
             transform: rotate(45deg);
         }
 
         &::after {
-            top: 15px;
+            top: 7px;
             transform: rotate(-45deg);
+        }
+
+        @media (min-width: 640px) {
+
+            &::before,
+            &::after {
+                content: "";
+                position: absolute;
+                background-color: white;
+                height: 1px;
+                width: 30px;
+                top: 50%;
+                right: -5px;
+            }
+
+            &::before {
+                top: -10px;
+                transform: rotate(45deg);
+            }
+
+            &::after {
+                top: 11px;
+                transform: rotate(-45deg);
+            }
+        }
+
+        @media (min-width: 1200px) {
+
+            &::before,
+            &::after {
+                content: "";
+                position: absolute;
+                background-color: white;
+                height: 1px;
+                width: 40px;
+                top: 50%;
+                right: -5px;
+            }
+
+            &::before {
+                top: -14px;
+                transform: rotate(45deg);
+            }
+
+            &::after {
+                top: 15px;
+                transform: rotate(-45deg);
+            }
         }
     }
 
     &__description {
+        font-size: 12px;
         color: var(--color-white);
+
+        @media (min-width: 640px) {
+            font-size: 24px;
+        }
+
+        @media (min-width: 1200px) {
+            font-size: 32px;
+        }
+
+        @media (min-width: 1400px) {
+            font-size: 36px;
+        }
+
     }
 
     &__wrapper {
+        display: flex;
         padding: var(--space-sm);
         align-items: center;
         gap: 10px;

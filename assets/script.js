@@ -259,11 +259,11 @@ document.addEventListener("DOMContentLoaded", function () {
         if (isValid) {
             const formData = {
                 name: form.elements.name.value.trim(),
-                surname: form.elements.surname.value.trim(),
+                // surname: form.elements.surname.value.trim(),
                 email: form.elements.email.value.trim(),
-                phone: form.elements.phone.value.trim(),
+                // phone: form.elements.phone.value.trim(),
                 company: form.elements.company.value.trim(),
-                job: form.elements.job.value.trim(),
+                // job: form.elements.job.value.trim(),
                 // taxId: form.elements.taxId.value.trim(),
                 privacyPolicy: form.elements["privacy-policy"].checked,
             };

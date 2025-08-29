@@ -14,7 +14,7 @@
     &__logo-img {
         height: 100%;
         max-width: 20vw;
-      
+
         @media (min-width: 640px) {
             max-width: 10vw;
         }
@@ -56,6 +56,9 @@
 
         &--active {
             transform: translateY(-50%) translateX(0) rotate(0deg);
+            background-color: white;
+            padding: 30px;
+            border-radius: 30px;
         }
 
         &.active {
@@ -85,7 +88,7 @@
 
     &__link {
         font-size: var(--fs-lg);
-        color: var(--color-orange);
+        color: var(--color-blue);
         text-align: left;
         display: flex;
         gap: calc(var(--fs-md) * .5);
@@ -97,7 +100,7 @@
 
 
         &:hover {
-            color: var(--color-white);
+            color: var(--color-dark);
 
             .header__link-icon {
                 opacity: 1;
@@ -215,7 +218,7 @@
         }
 
         &__link {
-            font-size: var(--fs-md);
+            font-size: 18px;
             padding: 0;
             border-bottom: none;
             text-align: center;
@@ -232,9 +235,19 @@
         }
     }
 
-    @media (min-width: 1500px) {
+    @media (min-width: 1400px) {
         &__link {
-            font-size: var(--fs-xl);
+            font-size: 24px;
+        }
+
+        &__logo {
+            height: calc(var(--fs-xl) * 2);
+        }
+    }
+
+    @media (min-width: 1800px) {
+        &__link {
+            font-size: 32px;
         }
 
         &__logo {
